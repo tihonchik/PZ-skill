@@ -1,4 +1,4 @@
 interface:
   display_name: "Оформление ПЗ"
-  short_description: "Оформление и проверка курсовой ПЗ в Word по шаблону v3"
+  short_description: "Оформление ПЗ в Word с приложениями или без них"
   default_prompt: "Используй $pz-skill для проверки моей ПЗ по шаблону v3. Покажи замечания без изменения файла."
